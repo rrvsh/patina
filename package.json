@@ -1,0 +1,15 @@
+{
+  "name": "@rrvsh/patina",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "extensions": [
+      "./pi/extensions/zmx-status.ts"
+    ]
+  }
+}

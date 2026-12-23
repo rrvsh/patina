@@ -1,0 +1,5 @@
+/rs/target/
+/result
+/.direnv/
+__pycache__/
+.DS_Store
